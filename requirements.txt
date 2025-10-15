@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+psycopg2-binary
+langchain
+langchain-openai
+python-dotenv
+langgraph
+chromadb
+python-multipart
